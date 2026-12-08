@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-08T06:28:53.237160+08:00",
-  "latest_completed_trade_date": "20261207",
+  "generated_at": "2026-12-09T05:08:25.524438+08:00",
+  "latest_completed_trade_date": "20261208",
   "frequency": "5min",
   "canonical_source_policy": "tushare_primary_akshare_exact_gap_fill",
   "products": [
     {
       "product": "T",
       "start_date": "20150320",
-      "end_date": "20261207",
-      "mapping_rows": 2849,
+      "end_date": "20261208",
+      "mapping_rows": 2850,
       "quality": {
         "rows": 147215,
         "first_datetime": "2015-03-20T09:15:00",
@@ -113,7 +113,8 @@
           "2026-12-02",
           "2026-12-03",
           "2026-12-04",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-08"
         ]
       },
       "source_overlap": {
@@ -150,8 +151,8 @@
     {
       "product": "TL",
       "start_date": "20230421",
-      "end_date": "20261207",
-      "mapping_rows": 879,
+      "end_date": "20261208",
+      "mapping_rows": 880,
       "quality": {
         "rows": 41183,
         "first_datetime": "2023-04-21T09:30:00",
@@ -250,7 +251,8 @@
           "2026-12-02",
           "2026-12-03",
           "2026-12-04",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-08"
         ]
       },
       "source_overlap": {
