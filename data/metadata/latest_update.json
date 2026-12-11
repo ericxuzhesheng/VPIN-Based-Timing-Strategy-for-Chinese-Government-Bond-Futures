@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-11T10:19:34.779305+08:00",
-  "latest_completed_trade_date": "20261210",
+  "generated_at": "2026-12-11T23:04:21.195510+08:00",
+  "latest_completed_trade_date": "20261211",
   "frequency": "5min",
   "canonical_source_policy": "tushare_primary_akshare_exact_gap_fill",
   "products": [
     {
       "product": "T",
       "start_date": "20150320",
-      "end_date": "20261210",
-      "mapping_rows": 2852,
+      "end_date": "20261211",
+      "mapping_rows": 2853,
       "quality": {
-        "rows": 147215,
+        "rows": 147839,
         "first_datetime": "2015-03-20T09:15:00",
-        "last_datetime": "2026-11-25T15:15:00",
-        "trade_dates": 2756,
+        "last_datetime": "2026-12-11T15:15:00",
+        "trade_dates": 2768,
         "contracts": 47,
         "rolls": 46,
         "source_rows": {
           "akshare": 64,
-          "tushare": 147151
+          "tushare": 147775
         },
         "missing_trade_dates": [
           "2015-05-04",
@@ -105,18 +105,7 @@
           "2026-11-19",
           "2026-11-20",
           "2026-11-23",
-          "2026-11-24",
-          "2026-11-26",
-          "2026-11-27",
-          "2026-11-30",
-          "2026-12-01",
-          "2026-12-02",
-          "2026-12-03",
-          "2026-12-04",
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10"
+          "2026-11-24"
         ]
       },
       "source_overlap": {
@@ -153,18 +142,18 @@
     {
       "product": "TL",
       "start_date": "20230421",
-      "end_date": "20261210",
-      "mapping_rows": 882,
+      "end_date": "20261211",
+      "mapping_rows": 883,
       "quality": {
-        "rows": 41183,
+        "rows": 41859,
         "first_datetime": "2023-04-21T09:30:00",
-        "last_datetime": "2026-11-24T15:15:00",
-        "trade_dates": 792,
+        "last_datetime": "2026-12-11T15:15:00",
+        "trade_dates": 805,
         "contracts": 16,
         "rolls": 15,
         "source_rows": {
           "akshare": 51,
-          "tushare": 41132
+          "tushare": 41808
         },
         "missing_trade_dates": [
           "2026-07-28",
@@ -244,19 +233,7 @@
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
-          "2026-11-23",
-          "2026-11-25",
-          "2026-11-26",
-          "2026-11-27",
-          "2026-11-30",
-          "2026-12-01",
-          "2026-12-02",
-          "2026-12-03",
-          "2026-12-04",
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10"
+          "2026-11-23"
         ]
       },
       "source_overlap": {
@@ -274,5 +251,6 @@
       },
       "akshare_errors": {}
     }
-  ]
+  ],
+  "common_data_through": "20261211"
 }
